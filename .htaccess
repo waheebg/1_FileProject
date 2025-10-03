@@ -1,0 +1,8 @@
+<IfModule mod_headers.c>
+    Header set Access-Control-Allow-Origin "*"
+    Header set Access-Control-Allow-Methods "GET, POST, OPTIONS"
+    Header set Access-Control-Allow-Headers "Content-Type, Authorization"
+</IfModule>
+Options -Indexes
+ErrorDocument 404 "<h1>NO paga <a href='index.php>GO Home</a></h1>"
+ErrorDocument 403 "<h1>NO paga <a href='index.php>GO Home</a></h1>"

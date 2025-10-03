@@ -1,0 +1,148 @@
+/* إعادة التعيين الأساسية */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* إعدادات الخطوط والألوان */
+:root {
+  --primary-color: #4A90E2;
+  --secondary-color: #50E3C2;
+  --bg-color: #F5F7FA;
+  --text-color: #333;
+  --danger-color: #E94E77;
+  --success-color: #7ED321;
+  --font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* عامة */
+body {
+  font-family: var(--font-family);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  direction: rtl;
+  line-height: 1.6;
+}
+
+.container {
+  width: 40%;
+  max-width: 1200px;
+  margin: 20px auto;
+}
+
+/* شريط التنقل */
+nav {
+  background-color: var(--primary-color);
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  justify-content: flex-end;
+}
+
+nav ul li a {
+  color: white;
+  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+nav ul li a:hover {
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+/* الأزرار */
+button, .btn {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover, .btn:hover {
+  background-color: var(--secondary-color);
+}
+
+/* النماذج */
+form {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+form .form-group {
+  margin-bottom: 15px;
+}
+
+form .form-group label {
+  display: block;
+  margin-bottom: 5px;
+}
+
+form .form-group input,
+form .form-group select,
+form .form-group textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: white;
+  margin-bottom: 20px;
+}
+
+table th, table td {
+  border: 1px solid #ddd;
+  padding: 8px;
+  text-align: center;
+}
+
+table th {
+  background-color: var(--primary-color);
+  color: white;
+}
+
+.alert {
+  padding: 10px 15px;
+  border-radius: 4px;
+  margin-bottom: 20px;
+}
+
+.alert.success {
+  background-color: var(--success-color);
+  color: white;
+}
+
+.alert.error {
+  background-color: var(--danger-color);
+  color: white;
+}
+
+/* ميديا كويري لجعل التصميم متجاوب */
+@media (max-width: 768px) {
+  nav ul {
+      flex-direction: column;
+      align-items: flex-end;
+  }
+  table, form {
+      font-size: 14px;
+  }
+}
+img{
+  width: 150px;
+  height: 100px;
+       }
